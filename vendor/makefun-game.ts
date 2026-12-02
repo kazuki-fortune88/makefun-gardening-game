@@ -75,7 +75,7 @@
 // game/ that is a symbolic link or other special file, game/ past game_max_files entries or game_max_bytes bytes
 // or a path past game_path_max_bytes, no game/index.html (or one over 1 MiB), screenshots/ holding no image or
 // more than the count cap, an image over its byte cap or neither PNG nor JPEG, and a text cap too small for the
-// Game block and the cut line. Its error's `limit` names the cap that refused, when a cap does.
+// Game block and the cut line. Its error's `limit` names the cap that refused, when a cap did.
 //
 // The scorer's references row parses every source module with acorn (its vendored copy), so the static-import scan
 // here is lexical only: it follows what a module says it imports for the dossier's order, and its refusals are the
@@ -527,7 +527,7 @@ export interface ImportMap {
 }
 
 /**
- * The page's one import map, or none: `map` and `error` both null when the page holds no import map (it is optional),
+ * A page's one import map, or none: `map` and `error` both null when the page holds no import map (it is optional),
  * `map` null and `error` saying why when the page holds one that cannot be used.
  */
 export interface ImportMapRead {
